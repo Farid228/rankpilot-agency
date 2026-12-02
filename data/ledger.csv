@@ -1,0 +1,4 @@
+Task ID,Timestamp,Assigned By,Agent Name,Task Description,Priority,Status,Output / Result Link,Completion Time
+T-0001,2026-12-02T00:57:42+02:00,Boss,Orion (Technical SEO Auditor),Audit homepage - Check https://example.com,High,Completed,http://localhost:8501/?task=T-0001,2026-12-02T00:57:47+02:00
+T-0002,2026-12-02T01:00:12+02:00,Boss (chat),Wren (SEO Content Writer),Write 3 linkedin posts about our new service - write 3 LinkedIn posts about our new service,Medium,Completed,http://localhost:8501/?task=T-0002,2026-12-02T01:00:17+02:00
+T-0003,2026-12-02T02:20:41+02:00,Boss,Kira (Keyword Strategist),Keywords for coffee shop - ,Medium,Completed,http://localhost:8501/?task=T-0003,2026-12-02T02:20:48+02:00

@@ -1,0 +1,8 @@
+{
+  "agency": "RankPilot SEO Agency",
+  "source_repo": "https://github.com/markfulton/ai-employees",
+  "installed_at": "2026-12-02",
+  "employees": ["pm","keyword","audit","content","onpage","links","competitor","analytics"],
+  "config": "config/agents.json",
+  "bridges": ["agency/ledger.py (Google Sheets)", "agency/emailer.py (Gmail)", "app.py (Dashboard)", "agency/chat.py (Chat)"]
+}

@@ -1,0 +1,6 @@
+venv/
+.venv/
+.streamlit/secrets.toml
+rankpilot-agency-*.json
+__pycache__/
+.env
